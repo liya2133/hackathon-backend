@@ -39,12 +39,12 @@ app.get("/test", (request, response) => {
 
 })
 
-app.get("/view-data", async(request, response) => {
+app.get("/view-data", async (request, response) => {
 
-    const Hackathon=await Hackathon.find()
-    response.json(Hackathon)
+    const data = await Hackathon.find()
+    response.json(data)
+
 })
-
 
 app.post("/add-data", async (request, response) => {
 
